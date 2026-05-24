@@ -1,0 +1,18 @@
+{
+  "name": "错题本 - 小学数学",
+  "short_name": "错题本",
+  "description": "小学生的数学错题助手，拍照识别、分析错误、生成练习题",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8F0",
+  "theme_color": "#FF6B35",
+  "icons": [
+    {
+      "src": "/assets/icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
